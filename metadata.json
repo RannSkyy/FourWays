@@ -1,0 +1,6 @@
+{
+  "name": "FourWays — Urban Electric Mobility",
+  "description": "Real urban life, reduced to four ways. Configure electric commuter bikes, locate certified service hubs, and book your test ride.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
